@@ -4,15 +4,15 @@ Evidence-based maintenance reports for `tokeniyi/Biblical-E-commerce-website`.
 
 ## Reports
 
-- [2026-12-02 — Maintenance follow-up](reports/2026-12-02.md) — checked the latest default-branch delta, revalidated the previously reported authentication, dev-tool, local configuration, payment-test, checkout inventory, and API test-discovery findings; no application-code changes since the prior review.
-- [2026-12-01 — Repository maintenance review](reports/2026-12-01.md) — revalidation of authentication/dev-tool exposure, auth contract, local configuration, payment-test coverage, checkout inventory consistency, and API test discovery on the latest `main`.
-- [2026-11-30 — Repository maintenance review](reports/2026-11-30.md) — initial repository-wide static review of mock/prototype boundaries, authentication integration, local environment setup, CI coverage, and checkout inventory behavior.
+- [2026-12-03 — Maintenance review](reports/2026-12-03.md) — verified current `main`, reviewed the documentation-only delta, and revalidated existing scaffold, authentication, dev-tool, configuration, payment-test, checkout inventory, and Jest discovery findings.
+- [2026-12-02 — Maintenance follow-up](reports/2026-12-02.md) — targeted source revalidation; no application-code changes since the prior review.
+- [2026-12-01 — Repository maintenance review](reports/2026-12-01.md) — revalidated authentication/dev-tool exposure, auth contract, local setup, payment-test coverage, inventory consistency, and API test discovery.
+- [2026-11-30 — Repository maintenance review](reports/2026-11-30.md) — initial broader static review of mock/prototype boundaries, authentication integration, local environment setup, CI coverage, and checkout inventory behavior.
 
 ## Review conventions
 
 - Every report records the exact default-branch commit reviewed.
-- Findings distinguish confirmed defects, conditional security risks, known scaffold limitations, and unverified hypotheses.
-- Each actionable finding includes severity, confidence, scope, complexity, evidence, impact, reproduction/validation notes, and remediation.
-- No application-code fix is made unless an editable workspace and relevant test execution are both available.
-- Reports are historical records: add new dated reports and update this index; do not delete prior entries.
-- Never push directly to `main`, bypass CI or branch protection, modify production data/secrets, or merge a pull request as part of maintenance review.
+- Findings distinguish confirmed defects, conditional security risks, scaffold limitations, and unverified hypotheses.
+- Actionable findings include severity, confidence, scope, complexity, evidence, impact, validation, and remediation.
+- No application fix is made without an editable workspace and relevant test execution.
+- Preserve historical reports; never push directly to `main`, bypass checks, modify production data/secrets, or merge PRs during maintenance review.
